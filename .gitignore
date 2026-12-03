@@ -23,6 +23,7 @@ dist/
 
 # Handoff notes (local only)
 HANDOFF.md
+CHANGELOG.md
 
 # Browser test output
 playwright-report/
