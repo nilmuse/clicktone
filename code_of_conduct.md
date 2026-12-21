@@ -1,37 +1,71 @@
-# Contributor Covenant Code of Conduct
+# Code of Conduct
 
-## Our Pledge
+## Commitment
 
-In the interest of fostering an open and welcoming environment, we as contributors and maintainers pledge to making participation in our project and our community a harassment-free experience for everyone, regardless of age, ethnicity, level of experience, nationality, personal appearance, race, or religion.
+Nilmuse projects are committed to providing a welcoming, respectful,
+and inclusive environment for everyone, free from harassment and
+discrimination.
 
-## Our Standards
+These standards apply equally to all participants, including project
+maintainers, contributors, and users, regardless of their identity,
+background, beliefs, abilities, or level of experience.
 
-Examples of behavior that contributes to creating a positive environment include:
+## Expected Behavior
 
-* Using welcoming language
-* Being respectful of differing viewpoints and experiences
-* Gracefully accepting constructive criticism
-* Focusing on what is best for the community
+- Communicate respectfully and constructively.
+- Welcome different perspectives and levels of experience.
+- Focus criticism on the work rather than the person.
+- Give and receive feedback in good faith.
+- Take responsibility for mistakes and respect personal boundaries.
 
-Examples of unacceptable behavior by participants include:
+## Unacceptable Behavior
 
-* Trolling, insulting/derogatory comments, and personal or political attacks
-* Public or private harassment
-* Publishing others' private information, such as a physical or electronic address, without explicit permission
-* Other conduct which could reasonably be considered inappropriate in a professional setting
-
-## Our Responsibilities
-
-Project maintainers are responsible for clarifying the standards of acceptable behavior and are expected to take appropriate and fair corrective action in response to any instances of unacceptable behavior.
-
-Project maintainers have the right and responsibility to remove, edit, or reject comments, commits, code, wiki edits, issues, and other contributions that are not aligned to this Code of Conduct, or to ban temporarily or permanently any contributor for other behaviors that they deem inappropriate, threatening, offensive, or harmful.
+- Harassment, bullying, threats, or intimidation.
+- Discrimination, hate speech, or degrading remarks.
+- Personal attacks and deliberately disruptive behavior.
+- Unwanted sexual attention or inappropriate sexual content.
+- Sharing personal or private information without consent.
+- Impersonation, evasion of moderation, or retaliation against reporters.
 
 ## Scope
 
-This Code of Conduct applies both within project spaces and in public spaces when an individual is representing the project or its community. Examples of representing a project or community include using an official project e-mail address, posting via an official social media account, or acting as an appointed representative at an online or offline event. Representation of a project may be further defined and clarified by project maintainers.
+This Code of Conduct applies to project-related interactions, including
+issues, pull requests, code reviews, discussions, and other official
+community spaces. It also applies when individuals officially represent
+the project.
+
+## Reporting
+
+Violations may be reported privately to the project maintainer,
+Max Gordeev (nilmuse), at [m@nilmuse.com](mailto:m@nilmuse.com).
+
+Reports should include a description of the incident and relevant links
+or supporting information, where available.
+
+Reports will be handled with care and discretion, with information
+shared only as necessary to address the incident or comply with
+applicable law.
+
+Violations of GitHub's policies may also be reported directly to
+[GitHub](https://github.com/contact/report-abuse).
 
 ## Enforcement
 
-Instances of abusive, harassing, or otherwise unacceptable behavior may be reported by contacting the project team. The project team will review and investigate all complaints, and will respond in a way that it deems appropriate to the circumstances. The project team is obligated to maintain confidentiality with regard to the reporter of an incident.
+The maintainer is responsible for reviewing reports fairly and taking
+appropriate action based on the circumstances and severity of each
+incident.
 
-Project maintainers who do not follow or enforce the Code of Conduct in good faith may face temporary or permanent repercussions as determined by other members of the project's leadership.
+Actions may include warnings, removal of inappropriate content,
+restrictions on participation, or temporary or permanent bans.
+
+Serious violations may require immediate action.
+
+## Attribution
+
+This Code of Conduct is adapted from the
+[Contributor Covenant, version 3.0](https://www.contributor-covenant.org/version/3/0/),
+stewarded by the Organization for Ethical Source and licensed under
+[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+
+This document is licensed under CC BY-SA 4.0. The project's software
+remains licensed under MIT.
