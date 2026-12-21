@@ -1,8 +1,8 @@
 {
   "name": "clicktone",
-  "version": "3.1.3",
-  "description": "A lightweight helper for UI sound feedback. It wraps the Web Audio API with a tiny, event-based API and a rock-solid iOS/Safari unlock.",
-  "author": "Maxim <m@nilmuse.com>",
+  "version": "3.1.4",
+  "description": "Web Audio API library for UI sound effects and interaction feedback, with iOS and Safari audio unlocking.",
+  "author": "Max Gordeev <m@nilmuse.com>",
   "license": "MIT",
   "repository": {
     "type": "git",
@@ -75,17 +75,15 @@
   },
   "keywords": [
     "audio",
-    "sound",
     "ui-sounds",
     "click-sound",
+    "button-sound",
     "sound-effects",
-    "playback",
     "web-audio",
-    "webaudio",
-    "audiocontext",
+    "web-audio-api",
     "audio-unlock",
-    "ios",
+    "audio-feedback",
     "safari",
-    "typescript"
+    "ios"
   ]
 }
