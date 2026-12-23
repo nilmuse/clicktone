@@ -1,8 +1,8 @@
 {
   "name": "clicktone",
-  "version": "3.1.4",
+  "version": "3.1.5",
   "description": "Web Audio API library for UI sound effects and interaction feedback, with iOS and Safari audio unlocking.",
-  "author": "Max Gordeev <m@nilmuse.com>",
+  "author": "Max Efremov <m@nilmuse.com>",
   "license": "MIT",
   "repository": {
     "type": "git",
